@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins' , sans-serif;
+    font-weight: 600;
+}
+.kapsayıcı{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-color: white;
+    height: 100vh;
+    width: 100vm;
+    border: 2px solid white;
+}
+.sehir-kartı{
+    width: 400px;
+    height: 400px;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 15px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 25px;
+    margin-top: 100px;
+    transition: transform 0.8s ease;
+}
+.metin-alanı .baslık{
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+    color: black;
+}
+.metin-alanı .acıklama{
+    font-size: 16px;
+    margin-top: 50px;
+    color: grey;
+    margin-bottom: 0px;
+    width: 350px;
+    height: 200px;
+}
+.button{
+    width: auto;
+    height: auto;
+    text-align: center;
+    border-radius: 15px;
+    font-size: 18px;
+    border: black solid 2px;
+    background-color: black;
+    color: white;
+    transition: all 0.3 ease;
+}
+.sehir-kartı:hover .metin-alanı .sehir-iconu{
+    transform:  scale(1.2);
+    transition:  transform 0.8s ease;
+}
+.sehir-kartı:hover{
+    cursor: pointer;
+    transition:  transform 0.8s ease;
+}
+.sehir-kartı:hover .metin-alanı .button{
+    background-color: white;
+    border-color: black;
+    color: black;
+}
+.metin-alanı img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-left: 290px;
+    margin-top: -50px;
+    position: absolute;
+    border: black solid 1px;
+}
+h1{
+    font-size: 50px;
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    margin-top: -600px;
+    margin-left: -250px;
+    text-decoration: underline;
+    text-underline-offset: 15px;
+    text-decoration-color: black ;
+    margin-bottom: 20px;
+}
